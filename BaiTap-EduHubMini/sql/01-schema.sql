@@ -8,7 +8,7 @@ CREATE TABLE members (
 CREATE TABLE courses (
 	id INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
 	course_name VARCHAR(150) NOT NULL,
-	capacity int,
+	capacity int NOT NULL CHECK (capacity > 0),
 	created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
 
